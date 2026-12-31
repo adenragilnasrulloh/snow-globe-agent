@@ -1,0 +1,22 @@
+# Optional Fly Machines config (the Hack-mas entry itself runs on a Sprite;
+# this is only a fallback host for the same dashboard). Smallest Machine,
+# auto-stop when idle to stay inside the Free plan's $5/month.
+app = "snow-globe-agent"          # rename to a unique app name before deploy
+primary_region = "sin"            # Singapore, closest to Indonesia
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
