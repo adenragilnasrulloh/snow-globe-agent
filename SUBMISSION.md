@@ -12,7 +12,7 @@ day, deadline weather, and a content idea — reading GitHub through a
 Sprites connector, with no paid model API, no token in the Sprite, and
 maximum ugly-sweater energy. 🧶
 
-Links to submit: code [repo link] · demo/post [demo or post link]
+Links to submit: code https://github.com/adenragilnasrulloh/snow-globe-agent · demo/post https://snow-globe-agent-cattc.sprites.app
 
 ## Reddit post
 
@@ -38,8 +38,8 @@ Two design choices I'm proud of:
   The dashboard shows connector status honestly (connected / error /
   offline) instead of crashing.
 
-Demo: [demo link]
-Code: [repo link]
+Demo: https://snow-globe-agent-cattc.sprites.app
+Code: https://github.com/adenragilnasrulloh/snow-globe-agent
 
 Built during Hack-mas on @flydotio Sprites. Shake responsibly. ❄️
 
@@ -60,8 +60,8 @@ Two design choices I'm proud of:
 • GitHub access goes through a Sprites connector gateway, so no
   GitHub token ever enters the Sprite or the code.
 
-Demo: [demo link]
-Code: [repo link]
+Demo: https://snow-globe-agent-cattc.sprites.app
+Code: https://github.com/adenragilnasrulloh/snow-globe-agent
 
 Thanks @flydotio for the Hack-mas excuse to build something silly
 and useful at the same time. 🧶
@@ -70,12 +70,12 @@ and useful at the same time. 🧶
 
 ## Day-of checklist (30–31 Dec → 1 Jan)
 
-- [ ] Account created by Eaglee herself; card step skipped (no-card path).
-- [ ] One Sprite created; GitHub connector added (OAuth by Eaglee) and
+- [x] Account created by Eaglee herself; card step skipped (no-card path).
+- [x] One Sprite created; GitHub connector added (OAuth by Eaglee) and
       granted to the Sprite; `GITHUB_CONNECTOR_GATEWAY_URL` exported.
-- [ ] Code on the Sprite, `./run-on-sprite.sh` running; dashboard loads,
+- [x] Code on the Sprite, `./run-on-sprite.sh` running; dashboard loads,
       globe shakes, `/api/brief` shows GitHub data, `/healthz` is 200.
-- [ ] Public repo pushed; demo video uploaded (unlisted is fine).
+- [x] Public repo pushed; demo video uploaded (unlisted is fine).
 - [ ] Post shared on Reddit or LinkedIn with @flydotio tagged.
 - [ ] Submitted before 2 Jan 2027 15:00 WIB; proof saved.
 - [ ] After winners are announced (4–7 Jan): destroy the Sprite, check
