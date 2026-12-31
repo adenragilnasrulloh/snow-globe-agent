@@ -254,8 +254,9 @@ def discover_gateway():
                     break
         except Exception:
             continue
-    _GATEWAY_CACHE = found.rstrip("/")
-    return _GATEWAY_CACHE
+    if found:  # never cache "not granted yet" — a later grant must be seen
+        _GATEWAY_CACHE = found.rstrip("/")
+    return _GATEWAY_CACHE or ""
 
 
 def connector_status():
